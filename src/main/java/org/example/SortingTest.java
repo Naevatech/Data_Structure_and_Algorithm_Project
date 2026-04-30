@@ -5,7 +5,7 @@ import java.util.Random;
 public class SortingTest {
     public static void sortingTest(int[] arr) {
         // The sizes required for your "Small, Medium, Large" testing
-//        int[] sizes = {1000, 5000, 10000};
+        // int[] sizes = {1000, 5000, 10000};
 
         for (int size : arr) {
             System.out.println("\n--- TESTING SIZE: " + size + " ---");
@@ -13,7 +13,7 @@ public class SortingTest {
             // 1. Generate Random Data
             int[] randomData = generateRandomArray(size);
 
-            // 2. Generate Already Sorted Data (Required for Best Case testing)
+            // 2. Generate Already Sorted Data
             int[] sortedData = Arrays.copyOf(randomData, randomData.length);
             Arrays.sort(sortedData);
 
@@ -23,6 +23,7 @@ public class SortingTest {
 //            BubbleSort.bubbleSort(Arrays.copyOf(randomData, randomData.length));
 //            QuickSort.quickSort(Arrays.copyOf(randomData, randomData.length));
 
+            //sorted Data algorithm details
             System.out.println("Already Sorted Dataset (Best Case):");
             InsertionSort.insertionSort(sortedData);
             BubbleSort.bubbleSort(sortedData);

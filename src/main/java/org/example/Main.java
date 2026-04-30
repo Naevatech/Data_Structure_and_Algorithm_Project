@@ -1,10 +1,4 @@
 package org.example;
-
-//import static org.example.BubbleSort.printArray2;
-//import static org.example.InsertionSort.printArray;
-
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
         //Array used for testing

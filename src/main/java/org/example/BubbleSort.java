@@ -7,6 +7,7 @@ public class BubbleSort {
         // 1. Capture start time immediately before the sorting logic
         long start = System.nanoTime();
 
+        //Algorithm
         for (int out = data.length - 1; out > 0; out--) {
             for (int in = 0; in < out; in++) {
                 comparisonBS++;
@@ -17,8 +18,7 @@ public class BubbleSort {
                     swapBS++;
                 }
             }
-            // REMOVED: Printing the array here.
-            // Only print during small-scale debugging, not during performance testing!
+
         }
 
         // 2. Capture end time immediately after the sorting logic finishes
@@ -30,7 +30,7 @@ public class BubbleSort {
         System.out.println("Bubble sort ComparisonsBS= " + comparisonBS);
         System.out.println("Bubble sort Execution time (nanoseconds): " + duration);
 
-        // 3. Optional: Convert to milliseconds for easier graphing in Excel
+        // 3. Conversion to milliseconds for easier graphing in Excel
         System.out.println("Bubble sort Execution time (milliseconds): " + (duration / 1_000_000.0));
     }
 

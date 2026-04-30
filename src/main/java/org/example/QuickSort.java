@@ -58,6 +58,7 @@ public class QuickSort {
         System.out.println("SwapsQS=" + swapQS);
         System.out.println("ComparisonsQS= " + comparisonQS);
         System.out.println("Execution time (ns): " + duration);
+        // Conversion to milliseconds for easier graphing in Excel
         System.out.println("Execution time (milliseconds): " + (duration / 1_000_000.0));
     }
 }

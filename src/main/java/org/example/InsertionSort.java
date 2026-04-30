@@ -5,7 +5,7 @@ public class InsertionSort {
     public static void insertionSort(int[] data) {
         int in, out, temp;
         int swapIS = 0;
-        int comparisonsIS = 0; // Added for assignment requirement
+        int comparisonsIS = 0;
         int copiesIS = 0;
 
         // Start the timer
@@ -33,12 +33,13 @@ public class InsertionSort {
         // Stop the timer
         long end = System.nanoTime();
         long duration = end - start;
-        // Print results matching your required format
+        // Print results matching required format
         System.out.println("\n-----Insertion Sort-----");
         System.out.println("Insertion sort: swapsIS=" + swapIS);
         System.out.println("Insertion sort: ComparisonsIS=" + comparisonsIS);
         System.out.println("Insertion sort: CopiesIS=" + copiesIS);
         System.out.println("Insertion sort Execution time (ns): " + duration);
+        // Conversion to milliseconds for easier graphing in Excel
         System.out.println("Insertion sort Execution time (milliseconds): " + (duration / 1_000_000.0));
     }
 
